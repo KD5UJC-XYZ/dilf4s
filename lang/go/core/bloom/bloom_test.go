@@ -7,10 +7,10 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/bloom"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/bloomerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/bloomvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/bloom"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/bloomerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/bloomvectors"
 )
 
 // vectors is shared/vectors/bloom_v1.json, parsed with this SDK's JSON parser and decoded into its generated type.

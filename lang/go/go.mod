@@ -1,4 +1,4 @@
-module github.com/scasplte2/dilf4s/lang/go
+module github.com/kd5ujc-xyz/dilf4s/lang/go
 
 go 1.26.0
 

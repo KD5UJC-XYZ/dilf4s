@@ -4,8 +4,8 @@
 package bloomvectors
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/bloomerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/bloomerrors"
 )
 
 // BloomCombination is `bloom-combination` (shared/schemas/bloom-vectors.cddl).

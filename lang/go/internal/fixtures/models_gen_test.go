@@ -3,9 +3,9 @@
 package fixtures_test
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixturea"
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixtureb"
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixturec"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixturea"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixtureb"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixturec"
 )
 
 // models is every generated model's rule, decoder and encoder, in module and rule order: a fresh slice.

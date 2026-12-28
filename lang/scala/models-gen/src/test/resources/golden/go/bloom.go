@@ -3,7 +3,7 @@
 // Package bloom holds the models of shared/schemas/bloom.cddl.
 package bloom
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // BloomFilter is `bloom-filter` (shared/schemas/bloom.cddl).
 type BloomFilter struct {

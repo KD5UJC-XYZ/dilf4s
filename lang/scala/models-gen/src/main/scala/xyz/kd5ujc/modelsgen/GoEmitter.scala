@@ -1102,7 +1102,7 @@ final class GoEmitter(
 object GoEmitter {
 
   /** The Go module of `lang/go`. */
-  val ModulePath = "github.com/scasplte2/dilf4s/lang/go"
+  val ModulePath = "github.com/kd5ujc-xyz/dilf4s/lang/go"
 
   /**
    * The modules core's own API is built on, emitted into package core: the codec and hash error families (which its

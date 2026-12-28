@@ -4,8 +4,8 @@
 package signingvectors
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/cryptoerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/cryptoerrors"
 )
 
 // Bip32PublicDerivation is `bip32-public-derivation` (shared/schemas/signing-vectors.cddl).

@@ -5,7 +5,7 @@ package fixturea
 
 import (
 	"fmt"
-	"github.com/scasplte2/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 )
 
 // InnerError is `inner-error` (lang/go/internal/fixtures/schemas/fixture-a.cddl): an error family, by kind (InnerErrorKind).

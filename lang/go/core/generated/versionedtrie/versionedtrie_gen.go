@@ -4,8 +4,8 @@
 package versionedtrie
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/trie"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/trie"
 )
 
 // StateKey is `state-key` (shared/schemas/versioned-trie.cddl).

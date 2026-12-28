@@ -163,7 +163,7 @@ object GoEmitterSuite extends SimpleIOSuite {
         expect(
           out.exists(
             _.contains(
-              "import (\n\t\"github.com/scasplte2/dilf4s/lang/go/core\"\n\t\"github.com/scasplte2/dilf4s/lang/go/core/generated/a\"\n)"
+              "import (\n\t\"github.com/kd5ujc-xyz/dilf4s/lang/go/core\"\n\t\"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/a\"\n)"
             )
           ),
           "imports"
@@ -348,12 +348,12 @@ object GoEmitterSuite extends SimpleIOSuite {
     val middle = ";# import leaf as leaf\nitems = [* leaf.item]\n"
     val top = ";# import middle as middle\nchain = { \"items\": middle.items, ? \"next\": chain }\n"
     val out = gen("leaf" -> leaf, "middle" -> middle, "top" -> top).map(_.getOrElse(GoEmitter.pathOf("top"), ""))
-    val path = "github.com/scasplte2/dilf4s/lang/go/core/generated"
+    val path = "github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated"
     expect(out.exists(_.contains("\tcore.ShowSliceOf(core.ShowValue[leaf.Item])(s, depth+1, x.Items)\n")), "the alias expanded")
       .and(
         expect(
           out.exists(
-            _.contains(s"import (\n\t\"fmt\"\n\t\"github.com/scasplte2/dilf4s/lang/go/core\"\n\t\"$path/leaf\"\n\t\"$path/middle\"\n)")
+            _.contains(s"import (\n\t\"fmt\"\n\t\"github.com/kd5ujc-xyz/dilf4s/lang/go/core\"\n\t\"$path/leaf\"\n\t\"$path/middle\"\n)")
           ),
           out.map(identity).fixtureAt("the generated sources")
         )

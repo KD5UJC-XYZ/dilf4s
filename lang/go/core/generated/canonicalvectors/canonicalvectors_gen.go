@@ -3,7 +3,7 @@
 // Package canonicalvectors holds the models of shared/schemas/canonical-vectors.cddl.
 package canonicalvectors
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // CanonicalAlgorithm is `canonical-algorithm` (shared/schemas/canonical-vectors.cddl).
 //

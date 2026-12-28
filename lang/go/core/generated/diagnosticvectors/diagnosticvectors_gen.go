@@ -3,7 +3,7 @@
 // Package diagnosticvectors holds the models of shared/schemas/diagnostic-vectors.cddl.
 package diagnosticvectors
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // DiagnosticPreview is `diagnostic-preview` (shared/schemas/diagnostic-vectors.cddl).
 type DiagnosticPreview struct {

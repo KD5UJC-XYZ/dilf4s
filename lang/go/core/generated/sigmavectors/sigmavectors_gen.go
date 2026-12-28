@@ -5,7 +5,7 @@ package sigmavectors
 
 import (
 	"fmt"
-	"github.com/scasplte2/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 )
 
 // Hex0x is `hex0x` (shared/schemas/sigma-vectors.cddl).

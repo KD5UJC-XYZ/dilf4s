@@ -8,12 +8,12 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/bloomerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/cryptoerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvmerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/proofserrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/storeerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/bloomerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/cryptoerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvmerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/proofserrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/storeerrors"
 )
 
 // p53 is 2^53, one past Number.MAX_SAFE_INTEGER: a TypeScript number holds it, but as it holds 2^53 + 1.

@@ -4,8 +4,8 @@
 package sigmadilf4svectors
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/sigmavectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/sigmavectors"
 )
 
 // SigmaDilf4sVectors is `sigma-dilf4s-vectors` (shared/schemas/sigma-dilf4s-vectors.cddl).

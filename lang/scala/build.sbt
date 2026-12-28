@@ -13,9 +13,9 @@ ThisBuild / semanticdbEnabled := true
 ThisBuild / semanticdbVersion := scalafixSemanticdb.revision
 
 // POM metadata of every published module
-ThisBuild / homepage := Some(url("https://github.com/scasplte2/dilf4s"))
+ThisBuild / homepage := Some(url("https://github.com/kd5ujc-xyz/dilf4s"))
 ThisBuild / licenses := List("Apache-2.0" -> url("https://www.apache.org/licenses/LICENSE-2.0.txt"))
-ThisBuild / scmInfo := Some(ScmInfo(url("https://github.com/scasplte2/dilf4s"), "scm:git:git@github.com:scasplte2/dilf4s.git"))
+ThisBuild / scmInfo := Some(ScmInfo(url("https://github.com/kd5ujc-xyz/dilf4s"), "scm:git:git@github.com:kd5ujc-xyz/dilf4s.git"))
 ThisBuild / developers := List(Developer("scasplte2", "scasplte2", "", url("https://github.com/scasplte2")))
 ThisBuild / versionScheme := Some("early-semver")
 

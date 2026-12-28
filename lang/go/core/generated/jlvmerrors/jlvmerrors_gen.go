@@ -5,10 +5,10 @@ package jlvmerrors
 
 import (
 	"fmt"
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/cryptoerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvm"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/proofserrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/cryptoerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvm"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/proofserrors"
 )
 
 // JlvmArgumentCount is `jlvm-argument-count` (shared/schemas/jlvm-errors.cddl): an error family, by kind (JlvmArgumentCountKind).

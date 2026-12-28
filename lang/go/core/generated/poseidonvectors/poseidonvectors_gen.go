@@ -3,7 +3,7 @@
 // Package poseidonvectors holds the models of shared/schemas/poseidon-vectors.cddl.
 package poseidonvectors
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // Decimal is `decimal` (shared/schemas/poseidon-vectors.cddl).
 type Decimal = string

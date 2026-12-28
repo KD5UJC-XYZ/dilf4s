@@ -4,9 +4,9 @@
 package jlvmvectors
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvm"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvmerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvm"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvmerrors"
 )
 
 // BuiltCopies is `built-copies` (shared/schemas/jlvm-vectors.cddl).
