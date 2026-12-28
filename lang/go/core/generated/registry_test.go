@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 )
 
 // modelCodec is a generated model by its rule, as a decode-then-encode round trip of a canonical value.

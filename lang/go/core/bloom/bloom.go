@@ -15,8 +15,8 @@ import (
 	"math/bits"
 	"slices"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/bloomerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/bloomerrors"
 )
 
 // Tag is the domain tag every item is hashed under.

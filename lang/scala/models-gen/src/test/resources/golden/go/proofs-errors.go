@@ -5,8 +5,8 @@ package proofserrors
 
 import (
 	"fmt"
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/storeerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/storeerrors"
 )
 
 // MerkleDigestSubject is `merkle-digest-subject` (shared/schemas/proofs-errors.cddl): an error family, by kind (MerkleDigestSubjectKind).

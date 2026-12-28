@@ -4,10 +4,10 @@
 package zkjlvm
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/cryptoerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvmerrors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/proofserrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/cryptoerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvmerrors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/proofserrors"
 )
 
 // ZkJlvmCause is `zk-jlvm-cause` (shared/schemas/zk-jlvm.cddl): a choice of ZkJlvmSigningCause, ZkJlvmSigmaCause, ZkJlvmZkCause, ZkJlvmGroth16Cause, ZkJlvmVrfCause, ZkJlvmHashCause, ZkJlvmMerkleCause, ZkJlvmTrieCause, ZkJlvmPoseidonCause and ZkJlvmPoseidonMerkleCause, each held by value (a pointer to one is no alternative).

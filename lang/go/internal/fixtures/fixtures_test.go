@@ -9,10 +9,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixturea"
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixtureb"
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixturec"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixturea"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixtureb"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixturec"
 )
 
 // modelCodec is a generated model by its rule, as a decode-then-encode round trip of a canonical value.

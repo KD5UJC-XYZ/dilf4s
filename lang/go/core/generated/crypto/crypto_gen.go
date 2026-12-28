@@ -3,7 +3,7 @@
 // Package crypto holds the models of shared/schemas/crypto.cddl.
 package crypto
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // Bip340Message is `bip340-message` (shared/schemas/crypto.cddl).
 type Bip340Message = [32]byte

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 )
 
 // FuzzModels drives every generated model's decoder: the first two bytes pick the model, the rest is CBOR. A decoder

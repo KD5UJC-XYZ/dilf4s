@@ -3,7 +3,7 @@
 // Package storage holds the models of shared/schemas/storage.cddl.
 package storage
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // VersionedRecord is `versioned-record` (shared/schemas/storage.cddl).
 //

@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvm"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/sigmavectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvm"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/sigmavectors"
 )
 
 // The verbs a caller formats a model with: each but %#v and %v reaches no Stringer, so fmt would walk the struct.

@@ -3,7 +3,7 @@
 // Package trie holds the models of shared/schemas/trie.cddl.
 package trie
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // TrieBranch is `trie-branch` (shared/schemas/trie.cddl).
 type TrieBranch struct {

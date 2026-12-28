@@ -12,12 +12,12 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/canonicalvectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/diagnosticvectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/merklevectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/versionedtrie"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/versionedtrievectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/canonicalvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/diagnosticvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/merklevectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/versionedtrie"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/versionedtrievectors"
 )
 
 // vectorsDir is the repository's shared/vectors.

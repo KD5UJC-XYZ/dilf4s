@@ -3,7 +3,7 @@
 // Package poseidon holds the models of shared/schemas/poseidon.cddl.
 package poseidon
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // FieldElement is `field-element` (shared/schemas/poseidon.cddl).
 type FieldElement = core.Int

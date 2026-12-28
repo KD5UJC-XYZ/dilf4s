@@ -5,8 +5,8 @@ package fixtureb
 
 import (
 	"fmt"
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/internal/fixtures/fixturea"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/internal/fixtures/fixturea"
 )
 
 // BoundedBytes is `bounded-bytes` (lang/go/internal/fixtures/schemas/fixture-b.cddl).

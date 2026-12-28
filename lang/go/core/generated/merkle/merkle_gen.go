@@ -3,7 +3,7 @@
 // Package merkle holds the models of shared/schemas/merkle.cddl.
 package merkle
 
-import "github.com/scasplte2/dilf4s/lang/go/core"
+import "github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 
 // MerkleConsistency is `merkle-consistency` (shared/schemas/merkle.cddl).
 type MerkleConsistency struct {

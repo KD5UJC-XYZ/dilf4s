@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
 )
 
 // A hash refusal names its algorithm as a member of the generated HashAlgorithm, with every payload field exact.

@@ -4,8 +4,8 @@
 package zkjlvmvectors
 
 import (
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/zkjlvm"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/zkjlvm"
 )
 
 // Hex is `hex` (shared/schemas/zk-jlvm-vectors.cddl).

@@ -12,17 +12,17 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/scasplte2/dilf4s/lang/go/core"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/canonicalvectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/crypto"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvm"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/jlvmvectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/kesvectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/merkle"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/merklevectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/refusalvectors"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/trie"
-	"github.com/scasplte2/dilf4s/lang/go/core/generated/trievectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/canonicalvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/crypto"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvm"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/jlvmvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/kesvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/merkle"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/merklevectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/refusalvectors"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/trie"
+	"github.com/kd5ujc-xyz/dilf4s/lang/go/core/generated/trievectors"
 )
 
 // vectorsDir is the repository's shared/vectors.
